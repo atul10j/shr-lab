@@ -204,15 +204,15 @@ const INSTRUMENTS = [
    Leave affiliation "" if not known. url is optional.
    ------------------------------------------------------------ */
 const COLLABORATORS = [
-  { name: "Dr. Aditya Vaishya", affiliation: "Ahmedabad University, Ahmedabad", area: "Atmospheric aerosols and black carbon", photo: "images/collaborators/vaishya.jpg", url: "" },
-  { name: "Dr. Saurabh Sharma", affiliation: "ARIES, Nainital", area: "Star formation and infrared observations", photo: "images/collaborators/saurabh.jpg", url: "" },
+  { name: "Dr. Aditya Vaishya", affiliation: "Ahmedabad University, Ahmedabad", area: "Atmospheric aerosols and black carbon", photo: "images/collaborators/vaishya.jpg", url: "https://ahduni.edu.in/academics/schools-centres/school-of-arts-and-sciences/faculty/aditya-vaishya/" },
+  { name: "Dr. Saurabh Sharma", affiliation: "ARIES, Nainital", area: "Star formation and infrared observations", photo: "images/collaborators/saurabh.jpg", url: "https://www.aries.res.in/saurabh/" },
   { name: "Dr. Mridusmita Buragohain", affiliation: "University of Hyderabad", area: "PAH astrochemistry", photo: "images/collaborators/buragohain.jpg", url: "" },
-  { name: "Prof. Som Kumar Sharma", affiliation: "Physical Research Laboratory, Ahmedabad", area: "Atmospheric boundary layer and clouds", photo: "images/collaborators/som.jpg", url: "" },
-  { name: "Dr. S. Suresh Babu", affiliation: "Space Physics Laboratory, VSSC (ISRO), Thiruvananthapuram", area: "Aerosol radiative forcing (ISRO-GBP ARFI network)", photo: "images/collaborators/babu.jpg", url: "" },
-  { name: "Dr. Mukunda Madhab Gogoi", affiliation: "Space Physics Laboratory, VSSC (ISRO), Thiruvananthapuram", area: "Aerosol radiative forcing (ISRO-GBP ARFI network)", photo: "images/collaborators/gogoi.jpg", url: "" },
+  { name: "Prof. Som Kumar Sharma", affiliation: "Physical Research Laboratory, Ahmedabad", area: "Atmospheric boundary layer and clouds", photo: "images/collaborators/som.jpg", url: "https://www.prl.res.in/~somkumar/" },
+  { name: "Dr. S. Suresh Babu", affiliation: "Space Physics Laboratory, VSSC (ISRO), Thiruvananthapuram", area: "Aerosol radiative forcing (ISRO-GBP ARFI network)", photo: "images/collaborators/babu.jpg", url: "https://www.spl.gov.in/SPLv2/images/CVs/ATRF-SURESH.pdf" },
+  { name: "Dr. Mukunda Madhab Gogoi", affiliation: "Space Physics Laboratory, VSSC (ISRO), Thiruvananthapuram", area: "Aerosol radiative forcing (ISRO-GBP ARFI network)", photo: "images/collaborators/gogoi.jpg", url: "https://www.spl.gov.in/SPLv2/images/CVs/ATRF-MUKUNDA.pdf" },
   { name: "Prof. Hum Chand", affiliation: "Central University of Himachal Pradesh, Dharamshala", area: "Active galactic nuclei and quasar absorption lines", note: "Co-supervisor of Dr. Vivek Kumar Jha (PhD 2024); formerly at ARIES, Nainital", photo: "images/collaborators/humchand.jpg", url: "https://humchand.in/" },
   { name: "Dr. Alok C. Gupta", affiliation: "ARIES, Nainital", area: "Multi-wavelength variability of blazars", note: "Co-supervisor of Dr. Tushar Tripathi (PhD 2024)", photo: "images/collaborators/alok.jpg", url: "https://www.aries.res.in/alok/" },
-  { name: "Prof. Dipankar Banerjee", affiliation: "Director, Indian Institute of Space Science and Technology (IIST), Thiruvananthapuram", area: "Solar physics: the corona and coronal mass ejections", note: "Co-supervisor of Dr. Nitin Vashishtha (PhD 2025); former Director of ARIES, Nainital", photo: "", url: "" },
+  { name: "Prof. Dipankar Banerjee", affiliation: "Director, Indian Institute of Space Science and Technology (IIST), Thiruvananthapuram", area: "Solar physics: the corona and coronal mass ejections", note: "Co-supervisor of Dr. Nitin Vashishtha (PhD 2025); former Director of ARIES, Nainital", photo: "", url: "https://www.iist.ac.in/node/55" },
 ];
 
 /* ------------------------------------------------------------
