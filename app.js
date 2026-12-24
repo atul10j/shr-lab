@@ -154,6 +154,7 @@
       L.linkedin && [L.linkedin, "LinkedIn"],
       L.github && [L.github, "GitHub"],
       L.website && [L.website, "Website"],
+      L.university && [L.university, "University profile"],
     ].filter((l) => l && safeUrl(l[0]));
     app.innerHTML = `<div class="wrap">
       <a class="back" href="#people">← All people</a>
