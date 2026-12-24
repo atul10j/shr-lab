@@ -10,7 +10,7 @@ const LAB = {
   name: "Astrophysics & Atmospheric Lab",
   short: "ShR Lab",
   motto: "Where Science Meets the Sky",
-  logo: "images/logo.jpg",
+  logo: "images/logo.jpg", universityLogo: "images/ddu-logo.jpg", universityUrl: "https://ddugu.ac.in/",
   university: "Deen Dayal Upadhyaya Gorakhpur University",
   department: "Department of Physics",
   tagline: "From interstellar molecules and star clusters to the aerosols over the Indo-Gangetic Plain.",
@@ -99,7 +99,7 @@ const PEOPLE = [
    ------------------------------------------------------------ */
 const INSTRUMENTS = [
   {
-    id: "aethalometer", name: "Aethalometer AE33", maker: "Magee Scientific / Aerosol d.o.o.", measures: "Black carbon", photo: "",
+    id: "aethalometer", name: "Aethalometer AE33", maker: "Magee Scientific / Aerosol d.o.o.", measures: "Black carbon", photo: "images/instruments/aethalometer.png", photoNote: "Aethalometer AE33 (manufacturer's image, not the lab's own unit).", photoCredit: "Aerosol d.o.o., CC0, via Wikimedia Commons", photoUrl: "https://commons.wikimedia.org/wiki/File:Aethalometer_AE33.png",
     desc: "Continuous measurement of black carbon aerosol from light absorption at seven wavelengths.",
     about: [
       "The aethalometer draws ambient air through a filter tape and continuously measures how much the collected particles dim light passing through the spot. Because black carbon absorbs light strongly, the rate at which the spot darkens gives the black carbon mass concentration in the air in near real time.",
@@ -118,7 +118,7 @@ const INSTRUMENTS = [
     links: [["AE33 user manual (NOAA copy)", "https://gml.noaa.gov/aftp/pub/betsy/AE33_UsersManual_Rev154.pdf"]],
   },
   {
-    id: "radiometer", name: "Multi-wavelength Solar Radiometer", maker: "Space Physics Laboratory, VSSC (ISRO)", measures: "Aerosol optical depth", photo: "",
+    id: "radiometer", name: "Multi-wavelength Solar Radiometer", maker: "Space Physics Laboratory, VSSC (ISRO)", measures: "Aerosol optical depth", photo: "images/instruments/radiometer.jpg", photoNote: "A similar kind of instrument: a sun photometer of NASA's AERONET network. The lab's radiometer is a different, ISRO-built design.", photoCredit: "Public domain, via Wikimedia Commons", photoUrl: "https://commons.wikimedia.org/wiki/File:AERONET_sunphotometer.jpg",
     desc: "Measures direct sunlight at ten wavelengths to derive the aerosol optical depth of the whole atmospheric column.",
     about: [
       "The multi-wavelength radiometer (MWR) tracks the Sun and records the direct solar radiation reaching the ground through a set of narrow-band filters on a rotating filter wheel. The more aerosol there is in the column of air above the site, the more the sunlight is dimmed.",
@@ -136,7 +136,7 @@ const INSTRUMENTS = [
     links: [["ARFI project, Space Physics Laboratory", "https://spl.gov.in/SPLv2/index.php/atrf-research/sdgas/arfi-objectives.html"]],
   },
   {
-    id: "lidar", name: "Vaisala CL31 Lidar Ceilometer", maker: "Vaisala", measures: "Clouds and boundary layer, up to 7 km", photo: "",
+    id: "lidar", name: "Vaisala CL31 Lidar Ceilometer", maker: "Vaisala", measures: "Clouds and boundary layer, up to 7 km", photo: "images/instruments/lidar.jpg", photoNote: "A Vaisala CL31 ceilometer at Washington Dulles International Airport, USA (not the lab's own unit).", photoCredit: "Famartin, CC BY-SA 4.0, via Wikimedia Commons", photoUrl: "https://commons.wikimedia.org/wiki/File:2017-12-23_10_49_36_CL-31_ceilometer_on_the_Automated_Surface_Observing_System_(ASOS)_at_Washington_Dulles_International_Airport_in_Chantilly,_Fairfax_County,_Virginia.jpg",
     desc: "A laser profiler that measures cloud base height and the atmospheric boundary layer up to about 7 km.",
     about: [
       "The ceilometer is a compact, all-weather lidar. It sends short pulses of near-infrared laser light straight up and times the light scattered back by cloud droplets and aerosol particles, which gives a profile of backscatter with height every few seconds, day and night.",
@@ -162,7 +162,7 @@ const INSTRUMENTS = [
     specs: [], lab: "", papers: [], links: [],
   },
   {
-    id: "weather-station", name: "Ultrasonic Weather Station", maker: "", measures: "Surface meteorology", photo: "",
+    id: "weather-station", name: "Ultrasonic Weather Station", maker: "", measures: "Surface meteorology", photo: "images/instruments/weather-station.jpg", photoNote: "Example of an ultrasonic weather station (a Vaisala WXT536 in Canada); the lab's own unit may be a different model.", photoCredit: "Pierre cb, CC BY-SA 4.0, via Wikimedia Commons", photoUrl: "https://commons.wikimedia.org/wiki/File:Station_météorologique_WXT536.jpg",
     desc: "Measures wind with an ultrasonic sensor, along with surface weather, alongside the aerosol observations.",
     about: [
       "An ultrasonic anemometer measures wind by timing pulses of sound sent between pairs of transducers. Sound travels faster with the wind than against it, so the difference in travel times gives wind speed and direction, with no moving parts to wear or stall in light winds.",
@@ -221,6 +221,20 @@ const COLLABORATORS = [
    people: ids of lab members who are authors (shows on their profile)
    external: true = an alumnus's paper written outside the lab
    ------------------------------------------------------------ */
+/* ------------------------------------------------------------
+   COLLABORATING INSTITUTIONS (shown at the bottom of the home page)
+   [name, website]
+   ------------------------------------------------------------ */
+const INSTITUTIONS = [
+  ["ARIES, Nainital", "https://www.aries.res.in/"],
+  ["Physical Research Laboratory, Ahmedabad", "https://www.prl.res.in/"],
+  ["Space Physics Laboratory, VSSC (ISRO)", "https://www.spl.gov.in/"],
+  ["Indian Institute of Space Science and Technology", "https://www.iist.ac.in/"],
+  ["Ahmedabad University", "https://ahduni.edu.in/"],
+  ["University of Hyderabad", "https://uohyd.ac.in/"],
+  ["Central University of Himachal Pradesh", "https://www.cuhimachal.ac.in/"],
+];
+
 const PUBLICATIONS = [
   {"title": "Unveiling the dynamical evolution of Berkeley 98: High-precision membership identification via hierarchical clustering", "authors": "Apara Tripathi, Ranjana Jaiswal, Arvind K. Dattatrey, Jayanand Maurya, Vaibhav Kumar Pandey, Rahul Kumar Anand, Prabhunath Prasad, Anju Maurya, R. K. S. Yadav, Shantanu Rastogi", "venue": "Publications of the Astronomical Society of Japan, psag170", "year": 2026, "type": "journal", "doi": "10.1093/pasj/psag170", "url": "", "people": ["tripathi", "jaiswal", "pandey", "anand", "prasad", "maurya", "rastogi"]},
   {"title": "NGC 2392 and NGC 4361: Spectroscopic diagnostics of planetary nebula evolution", "authors": "Atul Kumar Singh, Saurabh Sharma, Rahul Kumar Anand, Arpan Ghosh, Tarak Chand, Shantanu Rastogi", "venue": "Journal of Astrophysics and Astronomy, 47, 5", "year": 2026, "type": "journal", "doi": "10.1007/s12036-025-10120-5", "url": "", "people": ["atul", "anand", "rastogi"]},
@@ -430,7 +444,7 @@ const PROJECTS = [
     papers: [],
     staff: [["prasad", "Postdoctoral Fellow", "2 years"], ["atul", "Junior Research Fellow", "1 year"]],
     people: ["rastogi", "prasad", "atul"] },
-  { title: "Indian Lidar Network (ILIN)", agency: "Physical Research Laboratory (PRL), Ahmedabad", period: "Sanctioned 2023", status: "ongoing", pi: "", amount: "", desc: "", people: ["prasad"] },
+  { title: "Indian Lidar Network (ILIN)", agency: "Physical Research Laboratory (PRL), Ahmedabad", period: "Sanctioned 2023", status: "ongoing", pi: "", amount: "", desc: "", people: ["rastogi", "prasad"] },
   { title: "Study of tropospheric ozone and its radiative forcing effect", agency: "Council of Science and Technology, Uttar Pradesh (CST-UP)", period: "Sanctioned 2022", status: "completed", pi: "", amount: "₹9.44 lakh", desc: "", people: ["rastogi", "prasad"] },
   { title: "Studies of star formation in star clusters", agency: "Council of Science and Technology, Uttar Pradesh (CST-UP)", period: "Sanctioned 2022", status: "completed", pi: "", amount: "₹9.44 lakh", desc: "", people: ["rastogi", "tripathi"] },
   { title: "Observational investigation of PAH and dust features in galactic and extra-galactic environments", agency: "DST–JSPS Indo–Japan cooperative science programme", period: "Sanctioned 2014", status: "completed", pi: "", amount: "", desc: "", people: ["rastogi"] },

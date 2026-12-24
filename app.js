@@ -111,6 +111,9 @@
           ${NEWS.length ? `<div><h2 class="sec">News</h2>
             <ul class="news">${NEWS.map((n) => `<li><time>${esc(n.date)}</time>${esc(n.text)}</li>`).join("")}</ul></div>` : ""}
         </section>
+        ${typeof INSTITUTIONS !== "undefined" && INSTITUTIONS.length ? `<section><h2 class="sec">Collaborating institutions</h2>
+          <div class="insts">${INSTITUTIONS.map(([n, u]) => safeUrl(u) ? `<a class="inst" href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>` : `<span class="inst">${esc(n)}</span>`).join("")}</div>
+          <a class="more" href="#people">Meet our collaborators →</a></section>` : ""}
       </div>`;
     drawStars();
   }
@@ -257,7 +260,7 @@
       <a class="back" href="#facilities">← All instruments</a>
       <h1>${esc(i.name)}</h1>
       <div class="role">${[i.measures, i.maker].filter(Boolean).map(esc).join(" · ")}</div>
-      ${i.photo && safeUrl(i.photo) ? `<img class="instrument-photo" src="${esc(i.photo)}" alt="${esc(i.name)}">` : ""}
+      ${i.photo && safeUrl(i.photo) ? `<figure class="instrument-fig"><img class="instrument-photo" src="${esc(i.photo)}" alt="${esc(i.name)}"><figcaption>${esc(i.photoNote || "")} ${i.photoCredit ? (i.photoUrl && safeUrl(i.photoUrl) ? `<a href="${esc(i.photoUrl)}" target="_blank" rel="noopener">Photo: ${esc(i.photoCredit)}</a>` : `Photo: ${esc(i.photoCredit)}`) : ""}</figcaption></figure>` : ""}
       <section><h2 class="sec">How it works</h2>${(i.about || []).map((p) => `<p style="max-width:72ch">${esc(p)}</p>`).join("")}</section>
       ${i.lab ? `<section><h2 class="sec">At our lab</h2><p style="max-width:72ch">${esc(i.lab)}</p></section>` : ""}
       ${(i.specs || []).length ? `<section><h2 class="sec">Specifications</h2><dl class="specs">${i.specs.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl></section>` : ""}

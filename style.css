@@ -282,3 +282,14 @@ a.instrument .more { display: inline-block; margin-top: 12px; font-size: 13.5px;
 .project details .rel { color: var(--ink); }
 .projects-grid { grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); align-items: start; }
 @media (max-width: 520px) { .projects-grid { grid-template-columns: 1fr; } }
+
+/* University logo, instrument photo captions, collaborating institutions */
+.mark-img.uni { background: #fff; margin-right: -4px; }
+.instrument-fig { margin: 24px 0 0; max-width: 640px; }
+.instrument-fig .instrument-photo { margin-top: 0; max-height: 520px; object-fit: contain; background: rgba(127,127,127,.12); }
+.instrument-fig figcaption { font-size: 13px; opacity: .75; margin-top: 8px; line-height: 1.5; }
+.instrument img { object-position: center 30%; }
+.insts { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
+.inst { display: inline-block; padding: 10px 16px; border-radius: 999px; border: 1px solid rgba(127,127,127,.35); font-size: 14.5px; font-weight: 500; color: inherit; background: rgba(127,127,127,.08); }
+a.inst:hover { text-decoration: none; border-color: currentColor; }
+@media (max-width: 520px) { .mark-img.uni { display: none; } }
